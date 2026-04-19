@@ -2,35 +2,48 @@
 title: binthere
 description: Never lose your stuff again. AI-powered inventory for bins, drawers, and storage.
 template: splash
-hero:
-  tagline: Stop saying &ldquo;where the heck is this?&rdquo;
-  actions:
-    - text: Download on the App Store
-      link: https://apps.apple.com/app/binthere
-      icon: external
-      variant: primary
-    - text: See how it works
-      link: /docs/getting-started/
-      icon: right-arrow
-      variant: secondary
+head:
+  - tag: style
+    content: |
+      main > .content-panel:first-child:has(h1#_top) { display: none; }
 ---
 
 import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
 
-<div class="mt-8 grid gap-10">
+<div class="grid gap-10">
 
-<section class="grid gap-6 md:grid-cols-[1.1fr_1fr] md:items-center">
-  <div class="space-y-4">
-    <p class="text-xl leading-relaxed text-[var(--sl-color-gray-2)]">
-      binthere is a native iOS app that catalogs every bin, drawer, and
-      storage container in your life. Snap a photo &mdash; AI identifies,
-      names, and tags every item. Scan a QR code on the lid &mdash; see
-      exactly what&rsquo;s inside.
+<section class="grid gap-8 md:grid-cols-[1.25fr_1fr] md:items-start">
+  <div class="space-y-5">
+    <h1 class="text-5xl font-bold tracking-tight text-[var(--sl-color-white)] sm:text-6xl">binthere</h1>
+    <p class="text-2xl text-[var(--sl-color-gray-2)] sm:text-3xl">
+      Stop saying &ldquo;where the heck is this?&rdquo;
     </p>
-    <p class="text-lg text-[var(--sl-color-gray-3)]">
-      Set it up over a weekend. Stop buying duplicates. Stop digging through
-      boxes. Start finding.
-    </p>
+    <div class="flex flex-wrap gap-3 pt-1">
+      <a
+        href="https://apps.apple.com/app/binthere"
+        class="inline-flex items-center gap-2 rounded-full bg-[var(--sl-color-accent)] px-5 py-2.5 text-sm font-semibold text-[var(--sl-color-black)] hover:opacity-90"
+      >
+        Download on the App Store &rarr;
+      </a>
+      <a
+        href="/docs/getting-started/"
+        class="inline-flex items-center gap-2 rounded-full border border-white/20 px-5 py-2.5 text-sm font-semibold text-[var(--sl-color-white)] hover:bg-white/5"
+      >
+        See how it works
+      </a>
+    </div>
+    <div class="space-y-4 pt-4">
+      <p class="text-lg leading-relaxed text-[var(--sl-color-gray-2)]">
+        binthere is a native iOS app that catalogs every bin, drawer, and
+        storage container in your life. Snap a photo &mdash; AI identifies,
+        names, and tags every item. Scan a QR code on the lid &mdash; see
+        exactly what&rsquo;s inside.
+      </p>
+      <p class="text-base text-[var(--sl-color-gray-3)]">
+        Set it up over a weekend. Stop buying duplicates. Stop digging through
+        boxes. Start finding.
+      </p>
+    </div>
   </div>
   <div class="flex justify-center md:justify-end">
     <img
