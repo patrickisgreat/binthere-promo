@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+/* Starlight theme overrides — warm amber brand */
+:root {
+  --sl-color-accent-low: #3a2a0f;
+  --sl-color-accent: #f59e0b;
+  --sl-color-accent-high: #fde68a;
+  --sl-color-white: #ffffff;
+  --sl-color-gray-1: #eeeff2;
+  --sl-color-gray-2: #c0c2c7;
+  --sl-color-gray-3: #888b96;
+  --sl-color-gray-4: #545861;
+  --sl-color-gray-5: #353841;
+  --sl-color-gray-6: #24272f;
+  --sl-color-black: #17181c;
+
+  --sl-font: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+:root[data-theme='light'] {
+  --sl-color-accent-low: #fef3c7;
+  --sl-color-accent: #d97706;
+  --sl-color-accent-high: #78350f;
+}
+
+/* Hide the default Starlight hero on the home splash — we render our own */
+.home-custom .hero {
+  display: none;
+}

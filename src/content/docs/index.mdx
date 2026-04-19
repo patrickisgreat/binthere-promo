@@ -1,0 +1,118 @@
+---
+title: binthere
+description: Never lose your stuff again. AI-powered inventory for bins, drawers, and storage.
+template: splash
+hero:
+  tagline: Stop saying &ldquo;where the heck is this?&rdquo;
+  actions:
+    - text: Download on the App Store
+      link: https://apps.apple.com/app/binthere
+      icon: external
+      variant: primary
+    - text: See how it works
+      link: /docs/getting-started/
+      icon: right-arrow
+      variant: secondary
+---
+
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+<div class="mt-8 grid gap-10">
+
+<section class="grid gap-6 md:grid-cols-[1.1fr_1fr] md:items-center">
+  <div class="space-y-4">
+    <p class="text-xl leading-relaxed text-[var(--sl-color-gray-2)]">
+      binthere is a native iOS app that catalogs every bin, drawer, and
+      storage container in your life. Snap a photo &mdash; AI identifies,
+      names, and tags every item. Scan a QR code on the lid &mdash; see
+      exactly what&rsquo;s inside.
+    </p>
+    <p class="text-lg text-[var(--sl-color-gray-3)]">
+      Set it up over a weekend. Stop buying duplicates. Stop digging through
+      boxes. Start finding.
+    </p>
+  </div>
+  <div class="flex justify-center md:justify-end">
+    <img
+      src="/screens/08-zones-grid.png"
+      alt="binthere zones grid on iPhone"
+      class="w-full max-w-[280px] rounded-[2.25rem] shadow-2xl ring-1 ring-white/10"
+      loading="eager"
+    />
+  </div>
+</section>
+
+<section class="space-y-6">
+  <h2 class="text-2xl font-semibold">What it does</h2>
+  <CardGrid>
+    <Card title="AI-powered cataloging" icon="seti:camera">
+      Point your camera at an open bin. Claude identifies each item, names it, tags it, and estimates what it&rsquo;s worth. Review and save &mdash; no typing.
+    </Card>
+    <Card title="Printable QR labels" icon="document">
+      Every bin gets an auto-generated code like `D4J6` on a printable label. Stick it on the box, scan it with your phone, see what&rsquo;s inside.
+    </Card>
+    <Card title="NFC tags" icon="approve-check">
+      Tap your phone to an NFC-tagged bin to open it instantly &mdash; no camera, no scanning.
+    </Card>
+    <Card title="Zones" icon="open-book">
+      Group bins by room &mdash; Garage, Attic, Office. Import room names straight from Apple Home.
+    </Card>
+    <Card title="Check in / out" icon="random">
+      Lend a tool, borrow a book, track who has what and when it&rsquo;s due back.
+    </Card>
+    <Card title="Household sharing" icon="rocket">
+      Partners and roommates see the same inventory in real time. Sign in with Apple, Google, or email.
+    </Card>
+    <Card title="Reports & analytics" icon="bars">
+      Total value, item counts, overdue returns. Export to PDF or CSV for insurance or moves.
+    </Card>
+    <Card title="Privacy-first" icon="seti:lock">
+      No ads. No tracking. No selling your data. Works offline &mdash; cloud sync is opt-in.
+    </Card>
+  </CardGrid>
+</section>
+
+<section class="space-y-6">
+  <div class="flex items-end justify-between">
+    <h2 class="text-2xl font-semibold">See it in action</h2>
+    <a href="/docs/getting-started/" class="text-sm text-[var(--sl-color-accent-high)] hover:underline">Read the guide &rarr;</a>
+  </div>
+  <div class="grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4">
+    <img src="/screens/02-bins-list.png" alt="Bins list" class="rounded-2xl shadow-lg ring-1 ring-white/10" loading="lazy" />
+    <img src="/screens/05-bin-items.png" alt="Bin with items" class="rounded-2xl shadow-lg ring-1 ring-white/10" loading="lazy" />
+    <img src="/screens/07-item-detail.png" alt="Item detail" class="rounded-2xl shadow-lg ring-1 ring-white/10" loading="lazy" />
+    <img src="/screens/11-qr-label.png" alt="Printable QR label" class="rounded-2xl shadow-lg ring-1 ring-white/10" loading="lazy" />
+    <img src="/screens/09-zone-detail.png" alt="Zone detail" class="rounded-2xl shadow-lg ring-1 ring-white/10" loading="lazy" />
+    <img src="/screens/15-analytics.png" alt="Analytics dashboard" class="rounded-2xl shadow-lg ring-1 ring-white/10" loading="lazy" />
+    <img src="/screens/16-analytics-charts.png" alt="Analytics charts" class="rounded-2xl shadow-lg ring-1 ring-white/10" loading="lazy" />
+    <img src="/screens/14-reports.png" alt="Reports" class="rounded-2xl shadow-lg ring-1 ring-white/10" loading="lazy" />
+  </div>
+</section>
+
+<section class="space-y-6">
+  <h2 class="text-2xl font-semibold">Perfect for</h2>
+  <div class="grid gap-3 sm:grid-cols-2 md:grid-cols-3 text-[var(--sl-color-gray-2)]">
+    <div class="rounded-xl border border-white/10 bg-white/5 p-4">Garages, basements, attics, and storage units</div>
+    <div class="rounded-xl border border-white/10 bg-white/5 p-4">Seasonal stuff &mdash; holiday, sports, hobbies</div>
+    <div class="rounded-xl border border-white/10 bg-white/5 p-4">Hobbyists with parts, tools, and components</div>
+    <div class="rounded-xl border border-white/10 bg-white/5 p-4">Families preparing for a move</div>
+    <div class="rounded-xl border border-white/10 bg-white/5 p-4">Estate organization and downsizing</div>
+    <div class="rounded-xl border border-white/10 bg-white/5 p-4">Insurance documentation</div>
+  </div>
+</section>
+
+<section class="rounded-3xl border border-[var(--sl-color-accent)]/30 bg-[var(--sl-color-accent)]/5 p-8 text-center">
+  <h2 class="text-2xl font-semibold">Got a feature idea? A bug?</h2>
+  <p class="mt-2 text-[var(--sl-color-gray-2)]">
+    binthere is built by one developer. Your feedback shapes what ships next.
+  </p>
+  <div class="mt-6 flex flex-wrap justify-center gap-3">
+    <LinkCard
+      title="Send feedback or request a feature"
+      description="Takes 30 seconds. No sign-in required."
+      href="/feedback/"
+    />
+  </div>
+</section>
+
+</div>
